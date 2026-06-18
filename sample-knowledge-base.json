@@ -1,0 +1,488 @@
+[
+  {
+    "question": "Where can I find the Leave Tracker?",
+    "answer": "Leave Tracker Link",
+    "category": "Accenture",
+    "keywords": "find, leave, tracker"
+  },
+  {
+    "question": "Who is the Managing Director (MD)?",
+    "answer": "Sangita",
+    "category": "Accenture",
+    "keywords": "managing, director"
+  },
+  {
+    "question": "Who is the BED Lead?",
+    "answer": "Ashwin",
+    "category": "Accenture",
+    "keywords": "bed, lead"
+  },
+  {
+    "question": "Who is the Onshore Lead?",
+    "answer": "Jorge",
+    "category": "Accenture",
+    "keywords": "onshore, lead"
+  },
+  {
+    "question": "How can I raise conditional access?",
+    "answer": "Conditional Access Link",
+    "category": "Accenture",
+    "keywords": "raise, conditional, access"
+  },
+  {
+    "question": "Is access needed for raising conditional access?",
+    "answer": "Yes, access might be needed.",
+    "category": "Accenture",
+    "keywords": "access, needed, raising, conditional"
+  },
+  {
+    "question": "How can I find my People Lead?",
+    "answer": "You can search in the hierarchy. If not available, ask anyone in the development channel.",
+    "category": "Accenture",
+    "keywords": "find, people, lead"
+  },
+  {
+    "question": "Who is our HR Partner?",
+    "answer": "Mayuri More",
+    "category": "Accenture",
+    "keywords": "partner"
+  },
+  {
+    "question": "Who is the Global Technology Lead for the project?",
+    "answer": "Rajendra T. Prasad",
+    "category": "Accenture",
+    "keywords": "global, technology, lead, project"
+  },
+  {
+    "question": "Who is responsible as the ATC Global Network Lead?",
+    "answer": "Aditi Kulkarni",
+    "category": "Accenture",
+    "keywords": "responsible, atc, global, network, lead"
+  },
+  {
+    "question": "What is the name of the Delivery Unit (DU)?",
+    "answer": "Digital Partners 9940329290 - Digital Partner Services",
+    "category": "Accenture",
+    "keywords": "name, delivery, unit"
+  },
+  {
+    "question": "Who is the Delivery Unit (DU) Lead?",
+    "answer": "Sangita Bhalerao (Inherited)",
+    "category": "Accenture",
+    "keywords": "delivery, unit, lead"
+  },
+  {
+    "question": "What is the Market Unit (MU) for the project?",
+    "answer": "UKIA",
+    "category": "Accenture",
+    "keywords": "market, unit, project"
+  },
+  {
+    "question": "Who is the EMEA Market Lead?",
+    "answer": "Shankarnarayanan Sethuraman",
+    "category": "Accenture",
+    "keywords": "emea, market, lead"
+  },
+  {
+    "question": "Who is the EMEA-CMT Lead?",
+    "answer": "Anand Yegati Vasudevarao",
+    "category": "Accenture",
+    "keywords": "emea, cmt, lead"
+  },
+  {
+    "question": "Who is the CMT-UKIA Lead?",
+    "answer": "Anand Yegati Vasudevarao (Inherited)",
+    "category": "Accenture",
+    "keywords": "cmt, ukia, lead"
+  },
+  {
+    "question": "What is the Industry associated with the project?",
+    "answer": "Comms & Media Aligned",
+    "category": "Accenture",
+    "keywords": "industry, associated, project"
+  },
+  {
+    "question": "What is the Industry Level 1 classification?",
+    "answer": "Communications, Media & Technology",
+    "category": "Accenture",
+    "keywords": "industry, level, classification"
+  },
+  {
+    "question": "What is the Industry Level 2 classification?",
+    "answer": "Comms & Media",
+    "category": "Accenture",
+    "keywords": "industry, level, classification"
+  },
+  {
+    "question": "What is the Industry Level 3 classification?",
+    "answer": "Comms & Media",
+    "category": "Accenture",
+    "keywords": "industry, level, classification"
+  },
+  {
+    "question": "Who is the Digital Lead for the project?",
+    "answer": "Sangita Bhalerao",
+    "category": "Accenture",
+    "keywords": "digital, lead, project"
+  },
+  {
+    "question": "Who are the DU Leads for the project?",
+    "answer": "naga.k.choragudi and ashwin.deshpande",
+    "category": "Accenture",
+    "keywords": "leads, project"
+  },
+  {
+    "question": "Who is the Leadership Point of Contact (POC)?",
+    "answer": "Amit Vij",
+    "category": "Accenture",
+    "keywords": "leadership, point, contact, poc"
+  },
+  {
+    "question": "Who are the Backend Points of Contact (POCs)?",
+    "answer": "Jyoti Yadav, Atul Byle",
+    "category": "Accenture",
+    "keywords": "backend, points, contact, pocs"
+  },
+  {
+    "question": "Who is the HR representative for the project?",
+    "answer": "Mayuri More",
+    "category": "Accenture",
+    "keywords": "representative, project"
+  },
+  {
+    "question": "Who is the Frontend Developers Point of Contact (POC)?",
+    "answer": "Dwitesh Shetty",
+    "category": "Accenture",
+    "keywords": "frontend, developers, point, contact, poc"
+  },
+  {
+    "question": "What are the project locations?",
+    "answer": "Mumbai, Pune, Hyderabad, Kolkata",
+    "category": "Accenture",
+    "keywords": "project, locations"
+  },
+  {
+    "question": "Who is the Point of Contact (POC) for Pune?",
+    "answer": "Atul",
+    "category": "Accenture",
+    "keywords": "point, contact, poc, pune"
+  },
+  {
+    "question": "Who is the Point of Contact (POC) for Mumbai?",
+    "answer": "Arvind",
+    "category": "Accenture",
+    "keywords": "point, contact, poc, mumbai"
+  },
+  {
+    "question": "Who is the Point of Contact (POC) for Hyderabad?",
+    "answer": "Manohar",
+    "category": "Accenture",
+    "keywords": "point, contact, poc, hyderabad"
+  },
+  {
+    "question": "Who is the Point of Contact (POC) for Bangalore?",
+    "answer": "Shyam",
+    "category": "Accenture",
+    "keywords": "point, contact, poc, bangalore"
+  },
+  {
+    "question": "Who is the PMO for the project?",
+    "answer": "Saptrshi",
+    "category": "Accenture",
+    "keywords": "pmo, project"
+  },
+  {
+    "question": "What is the name of the project?",
+    "answer": "DU: Digital Partner, Market Unit: UKIA, Client: Vodafone UK",
+    "category": "Accenture",
+    "keywords": "name, project"
+  },
+  {
+    "question": "Who are the Client Points of Contact (POCs)?",
+    "answer": "Karl, Craig",
+    "category": "Accenture",
+    "keywords": "client, points, contact, pocs"
+  },
+  {
+    "question": "What is the total number of people involved in the project?",
+    "answer": "150",
+    "category": "Accenture",
+    "keywords": "total, number, people, involved, project"
+  },
+  {
+    "question": "What is the Card Number (PAN) for Frictionless / Not Authenticated (Stolen)?",
+    "answer": "4000400000000100",
+    "category": "Accenture",
+    "keywords": "card, number, pan, frictionless, not, authenticated, stolen"
+  },
+  {
+    "question": "What is the Card Number (PAN) for Frictionless / Attempted?",
+    "answer": "4000400000000110",
+    "category": "Accenture",
+    "keywords": "card, number, pan, frictionless, attempted"
+  },
+  {
+    "question": "What is the Card Number (PAN) for Frictionless / Unavailable?",
+    "answer": "4000400000000120",
+    "category": "Accenture",
+    "keywords": "card, number, pan, frictionless, unavailable"
+  },
+  {
+    "question": "What is the Card Number (PAN) for Frictionless / Rejected (Suspected Fraud)?",
+    "answer": "4000400000000130",
+    "category": "Accenture",
+    "keywords": "card, number, pan, frictionless, rejected, suspected, fraud"
+  },
+  {
+    "question": "What is the Card Number (PAN) for Frictionless / Error?",
+    "answer": "4000400000000140",
+    "category": "Accenture",
+    "keywords": "card, number, pan, frictionless, error"
+  },
+  {
+    "question": "What is the Card Number (PAN) for Frictionless / Successful?",
+    "answer": "4000400000000150",
+    "category": "Accenture",
+    "keywords": "card, number, pan, frictionless, successful"
+  },
+  {
+    "question": "What is the Card Number (PAN) for Challenge / Successful?",
+    "answer": "4000400000000160",
+    "category": "Accenture",
+    "keywords": "card, number, pan, challenge, successful"
+  },
+  {
+    "question": "What is the Card Number (PAN) for Challenge / Invalid Password?",
+    "answer": "4000400000000170",
+    "category": "Accenture",
+    "keywords": "card, number, pan, challenge, invalid, password"
+  },
+  {
+    "question": "What is the Card Number (PAN) for Challenge / Cancelled?",
+    "answer": "4000400000000180",
+    "category": "Accenture",
+    "keywords": "card, number, pan, challenge, cancelled"
+  },
+  {
+    "question": "What is the Card Number (PAN) for Challenge / Rejected?",
+    "answer": "4000400000000190",
+    "category": "Accenture",
+    "keywords": "card, number, pan, challenge, rejected"
+  },
+  {
+    "question": "What is the Service/Group Level 1?",
+    "answer": "Technology",
+    "category": "Accenture",
+    "keywords": "service, group, level"
+  },
+  {
+    "question": "What is the Service/Group Level 2?",
+    "answer": "Software & Platform Engineering",
+    "category": "Accenture",
+    "keywords": "service, group, level"
+  },
+  {
+    "question": "What is the Service/Group Level 3?",
+    "answer": "Application Engineering",
+    "category": "Accenture",
+    "keywords": "service, group, level"
+  },
+  {
+    "question": "What is the Industry?",
+    "answer": "Comms & Media Aligned",
+    "category": "Accenture",
+    "keywords": "industry"
+  },
+  {
+    "question": "What is the Industry Level 1?",
+    "answer": "Communications, Media & Technology",
+    "category": "Accenture",
+    "keywords": "industry, level"
+  },
+  {
+    "question": "What is the Industry Level 2?",
+    "answer": "Comms & Media",
+    "category": "Accenture",
+    "keywords": "industry, level"
+  },
+  {
+    "question": "What is the Industry Level 3?",
+    "answer": "Comms & Media",
+    "category": "Accenture",
+    "keywords": "industry, level"
+  },
+  {
+    "question": "What is the City?",
+    "answer": "Mumbai",
+    "category": "Accenture",
+    "keywords": "city"
+  },
+  {
+    "question": "What is the Supervisory Organization Level 1?",
+    "answer": "Global Technology (Rajendra T. Prasad)",
+    "category": "Accenture",
+    "keywords": "supervisory, organization, level"
+  },
+  {
+    "question": "What is the Supervisory Organization Level 2?",
+    "answer": "ATC Global Network (Aditi Kulkarni)",
+    "category": "Accenture",
+    "keywords": "supervisory, organization, level"
+  },
+  {
+    "question": "What is the Supervisory Organization Level 3?",
+    "answer": "ATC - India (Aditi Kulkarni)",
+    "category": "Accenture",
+    "keywords": "supervisory, organization, level"
+  },
+  {
+    "question": "What is the Supervisory Organization Level 4?",
+    "answer": "EMEA Market (Shankarnarayanan Sethuraman)",
+    "category": "Accenture",
+    "keywords": "supervisory, organization, level"
+  },
+  {
+    "question": "What is the Supervisory Organization Level 5?",
+    "answer": "EMEA-UKI (Swapnil Wani)",
+    "category": "Accenture",
+    "keywords": "supervisory, organization, level"
+  },
+  {
+    "question": "What is the Supervisory Organization Level 6?",
+    "answer": "UKI-CMT2 (Balaji Venkataraman)",
+    "category": "Accenture",
+    "keywords": "supervisory, organization, level"
+  },
+  {
+    "question": "What is the Org Unit?",
+    "answer": "UKI-C&M-CMTCEA2407 (Sangita Bhalerao)",
+    "category": "Accenture",
+    "keywords": "org, unit"
+  },
+  {
+    "question": "What is the Org ID?",
+    "answer": "60022521 Accenture",
+    "category": "Accenture",
+    "keywords": "org"
+  },
+  {
+    "question": "What is the Company?",
+    "answer": "8102 ASOL-Mumbai STPI Company",
+    "category": "Accenture",
+    "keywords": "company"
+  },
+  {
+    "question": "What is the Company Hierarchy?",
+    "answer": "Accenture India Company",
+    "category": "Accenture",
+    "keywords": "company, hierarchy"
+  },
+  {
+    "question": "What is the Market Location?",
+    "answer": "India",
+    "category": "Accenture",
+    "keywords": "market, location"
+  },
+  {
+    "question": "What is the Market Unit Location?",
+    "answer": "India",
+    "category": "Accenture",
+    "keywords": "market, unit, location"
+  },
+  {
+    "question": "What is the Country/Territory?",
+    "answer": "India",
+    "category": "Accenture",
+    "keywords": "country, territory"
+  },
+  {
+    "question": "What is the Growth Engine?",
+    "answer": "Cloud",
+    "category": "Accenture",
+    "keywords": "growth, engine"
+  },
+  {
+    "question": "where is wiki link ?",
+    "answer": "On vodafone ADO link : https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/Digital%20X.wiki/80/Digital\nLink: https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/Digital%20X.wiki/80/Digital",
+    "category": "Vodafone",
+    "keywords": "wiki, link"
+  },
+  {
+    "question": "dummy payment card details ?",
+    "answer": "https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/Digital%20X.wiki/1667/3ds-test-cards-data\nLink: https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/Digital%20X.wiki/1667/3ds-test-cards-data",
+    "category": "Vodafone",
+    "keywords": "dummy, payment, card, details"
+  },
+  {
+    "question": "Leave Tracker",
+    "answer": "https://dev.azure.com/vfuk-digital/Digital/_apps/hub/ms-devlabs.team-calendar.team-calendar?team=4fb0f5be-0002-4444-84bd-dae042cc07e5\nNotes: Choose your team from Teams dropdown and Month accordingly",
+    "category": "Vodafone",
+    "keywords": "leave, tracker"
+  },
+  {
+    "question": "bastion Set up",
+    "answer": "https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/Digital%20X.wiki/29500/Setup-Bastion",
+    "category": "Vodafone",
+    "keywords": "bastion, set"
+  },
+  {
+    "question": "how to connect bastion",
+    "answer": "https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/Digital%20X.wiki/29498/Connect-to-Bastion",
+    "category": "Vodafone",
+    "keywords": "connect, bastion"
+  },
+  {
+    "question": "what is the release process",
+    "answer": "https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/Digital%20X.wiki/15639/Release-Process",
+    "category": "Vodafone",
+    "keywords": "release, process"
+  },
+  {
+    "question": "Where can i generate pat",
+    "answer": "https://dev.azure.com/vfuk-digital/_usersSettings/tokens",
+    "category": "Vodafone",
+    "keywords": "generate, pat"
+  },
+  {
+    "question": "payment test data link",
+    "answer": "https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/Digital%20X.wiki/1667/3ds-test-cards-data",
+    "category": "Vodafone",
+    "keywords": "payment, test, data, link"
+  },
+  {
+    "question": "Vodafone AWS link for login",
+    "answer": "https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/Digital%20X.wiki/18097/AWS-Introduction",
+    "category": "Vodafone",
+    "keywords": "vodafone, aws, link, login"
+  },
+  {
+    "question": "CRE team services",
+    "answer": "https://dx-team-services.vf-cep.engineering.vodafone.com/9f2fb151-e7b7-4b2e-ab9c-2c17d1db61d7",
+    "category": "Vodafone",
+    "keywords": "cre, team, services"
+  },
+  {
+    "question": "whitelisting link",
+    "answer": "https://dx-team-services.vf-cep.engineering.vodafone.com/9f2fb151-e7b7-4b2e-ab9c-2c17d1db61d7",
+    "category": "Vodafone",
+    "keywords": "whitelisting, link"
+  },
+  {
+    "question": "till logs link",
+    "answer": "https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/DXL%20Wiki/7089/TIL-Logs",
+    "category": "Vodafone",
+    "keywords": "till, logs, link"
+  },
+  {
+    "question": "Datadog link",
+    "answer": "https://app.datadoghq.com/logs?query=&cols=host%2Cservice&fromUser=true&messageDisplay=inline&refresh_mode=sliding&storage=hot&stream_sort=desc&viz=stream&from_ts=1772785155043&to_ts=1772786055043&live=true",
+    "category": "Vodafone",
+    "keywords": "datadog, link"
+  },
+  {
+    "question": "Feature flaging link",
+    "answer": "https://dev.azure.com/vfuk-digital/Digital/_wiki/wikis/Digital%20X.wiki/4554/Feature-Flagging",
+    "category": "Vodafone",
+    "keywords": "feature, flaging, link"
+  }
+]
